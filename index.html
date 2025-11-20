@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>OOP Transport Demo</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        button { margin: 5px; padding: 8px 12px; }
+        .log { white-space: pre-line; margin-top: 20px; padding: 10px; border: 1px solid #aaa; }
+    </style>
+</head>
+<body>
+<button onclick="bmw.accelerate(10)">BMW Ускорить</button>
+<button onclick="bmw.brake(10)">BMW Тормозить</button>
+
+<button onclick="trek.accelerate(5)">Trek Ускорить</button>
+<button onclick="trek.brake(5)">Trek Тормозить</button>
+
+<button onclick="tesla.accelerate(15)">Tesla Ускорить</button>
+<button onclick="tesla.brake(10)">Tesla Тормозить</button>
+<button onclick="tesla.charge(10)">Tesla Зарядить</button>
+
+<div class="log" id="log"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
